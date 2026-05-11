@@ -1,0 +1,65 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenvs
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.coverage
+.tox/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs and DB
+cybercbp.log
+db/*.db
+
+# ML artifacts and data
+ml_engine/models/*.pkl
+ml_engine/data/
+
+# Reports
+reports/exports/*.json
+reports/exports/*.csv
+
+# Nohup / background output
+nohup.out
+
+# Secrets
+.env
+secrets.json
+
+# Editor temp files
+*~
+*.swp
+
+# JetBrains
+.idea/
